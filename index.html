@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grade Calculator Program</title>
+  <link rel="stylesheet" type="text/css" href="./css/style1.css">
+  </head>
+<body>
+<h1>Build a calculator using Operators & Functions</h1>
+
+<table border="1">
+    <tr>
+    <td colspan="3"><h3>Simple Calculator</h3></td>
+    </tr>
+    <tr>
+    <td><input type="number" name="input1" id="input1" placeholder="Num1"></td>
+    <td><input type="number" name="input2" id="input2" placeholder="Num2"></td>
+    <td><p id="output"></p></td>
+</tr>
+<tr>
+    <td><button id="add" onclick="add()" class="btn add">+</button></td>
+    <td><button id="subt" onclick="subt()" class="btn subt">-</button></td>
+    <td><button id="multi" onclick="multi()" class="btn multi">*</button></td>
+</tr>
+<tr>
+    <td><button id="div" onclick="div()" class="btn div">/</button></td>
+    <td><button id="square" onclick="square()" class="btn square">x<sup>2</sup></button></td>
+    <td><button id="cube" onclick="cube()"class="btn cube">x<sup>3</sup></button></td>
+</tr>
+
+<!-- <tr>
+    <td><button id="ok" onclick="submit()" type="submit" class="btn ok">OK</button></td>
+    <td><button id="cancel" type="reset" class="btn cancel">CANCEL</button></td>
+    <td><button id="equal" onclick="submit()" type="submit" class="btn equal">=</button></td>
+</tr> -->
+
+</table>
+
+<script>
+function add()
+{
+let myTable = document.querySelector("table");
+let trow = myTable.querySelectorAll("tr");
+let tdata = trow[1].querySelectorAll("td");
+let td1 = tdata[0].querySelector("#input1").value;
+let td2 = tdata[1].querySelector("#input2").value;
+let td3 = tdata[2].querySelector("#output");
+let result = parseInt(td1) + parseInt(td2);
+
+if (td1 == "" || td2 == "")
+{
+alert ("please provide another input");
+}
+else{
+td3.innerHTML = result;
+}
+
+// td3.innerHTML = result;
+
+// console.log(result);
+
+}
+
+function subt()
+{
+let myTable = document.querySelector("table");
+let trow = myTable.querySelectorAll("tr");
+let tdata = trow[1].querySelectorAll("td");
+let td1 = tdata[0].querySelector("#input1").value;
+let td2 = tdata[1].querySelector("#input2").value;
+let td3 = tdata[2].querySelector("#output");
+let result = parseInt(td1) - parseInt(td2);
+
+if (td1 == "" || td2 == "")
+{
+alert ("please provide another input");
+}
+else{
+td3.innerHTML = result;
+}
+
+}
+
+function multi()
+{
+let myTable = document.querySelector("table");
+let trow = myTable.querySelectorAll("tr");
+let tdata = trow[1].querySelectorAll("td");
+let td1 = tdata[0].querySelector("#input1").value;
+let td2 = tdata[1].querySelector("#input2").value;
+let td3 = tdata[2].querySelector("#output");
+let result = parseInt(td1) * parseInt(td2);
+
+if (td1 == "" || td2 == "")
+{
+alert ("please provide another input");
+}
+else{
+td3.innerHTML = result;
+}
+
+}
+
+function div()
+{
+let myTable = document.querySelector("table");
+let trow = myTable.querySelectorAll("tr");
+let tdata = trow[1].querySelectorAll("td");
+let td1 = tdata[0].querySelector("#input1").value;
+let td2 = tdata[1].querySelector("#input2").value;
+let td3 = tdata[2].querySelector("#output");
+let result = parseInt(td1) / parseInt(td2);
+
+if (td1 == "" || td2 == "")
+{
+alert ("please provide another input");
+}
+else{
+td3.innerHTML = result;
+}
+}
+
+function square()
+{
+let myTable = document.querySelector("table");
+let trow = myTable.querySelectorAll("tr");
+let tdata = trow[1].querySelectorAll("td");
+let td1 = tdata[0].querySelector("#input1").value;
+let td2 = tdata[1].querySelector("#input2").value;
+let td3 = tdata[2].querySelector("#output");
+let result = parseInt(td1) * parseInt(td1) || parseInt(td2) * parseInt(td2) ;
+
+if (td1 & td2)
+{
+alert ("please provide only one input");
+}
+else{
+td3.innerHTML = result;
+}
+
+}
+
+function cube()
+{
+let myTable = document.querySelector("table");
+let trow = myTable.querySelectorAll("tr");
+let tdata = trow[1].querySelectorAll("td");
+let td1 = tdata[0].querySelector("#input1").value;
+let td2 = tdata[1].querySelector("#input2").value;
+let td3 = tdata[2].querySelector("#output");
+let result = parseInt(td1) * parseInt(td1) * parseInt(td1) || parseInt(td2) * parseInt(td2) * parseInt(td2) ;
+
+if (td1 & td2)
+{
+alert ("please provide only one input");
+}
+else{
+td3.innerHTML = result;
+}
+console.log(result);
+
+}
+
+
+</script>
+</body>
+</html>
